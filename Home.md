@@ -2,5 +2,5 @@
 
 ## [Quickstart Guide](Quickstart-Guide)
 
-## [Soundstack 2017 Workshop Content](Head-tracking Workshop)
+## [Soundstack 2017 Workshop Content](Head-Tracking-Workshop)
 
