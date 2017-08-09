@@ -1,8 +1,6 @@
 # Bela On Ur Head Wiki
 
-## Quickstart Guide
-### Hardware Setup
-### Software Installation
+## [Quickstart Guide](Quickstart-Guide)
 
-## Soundstack 2017 Workshop Content
+## [Soundstack 2017 Workshop Content](Head-tracking Workshop)
 
