@@ -22,9 +22,17 @@ There is a now a smaller version of the board called Bela Mini based on the Pock
 
 
 # Intro to Pure Data
-[Introduction to programming with Pure Data](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
+1. [Getting started with Pure Data](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
 
-[Download these example patches by clicking here.](https://github.com/theleadingzero/pure-data-bela-tutorials/archive/workshops-aug2018.zip)
+2. [Download the examples Pure Data patches]
+
+3. On your computer, open up [1_Playing an Audio File in PD](https://github.com/theleadingzero/pure-data-bela-tutorials/tree/master/examples/1_Playing%20an%20Audio%20File%20in%20PD). 
+
+4. Opening the file causes some errors to appear. This is because the patch is using abstractions that aren't in the standard Pure Data library. We need to add the folder of downloaded abstractions to Pure Data via the Pd (on Mac) or File (on other OSes) -> Preferences -> Path... menu.
+
+5. Returning to the Pure Data patch, change the audio sample being played to a different file. There are a selection of wav files included in the abstractions folder that you can choose from.
+
+
 
 # Pure Data on Bela
 [Here is the full documentation for building Pure Data patches on Bela](https://github.com/BelaPlatform/Bela/wiki/Running-Puredata-patches-on-Bela). We will be using the IDE (not following the instructions for using Heavy).
