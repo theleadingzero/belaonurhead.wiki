@@ -64,5 +64,4 @@ These are the sensors you can build. You can make as many or as few as you would
 
 [Paper slider](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Slider-sensor/slider-instructions.md)
 
-[Push button]
 
