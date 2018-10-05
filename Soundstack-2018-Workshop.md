@@ -4,7 +4,7 @@ This workshop has four parts:
 
 2. Then we'll move to working with Pure Data on Bela.
 
-3. We'll then dig into the spatial audio theory and render a binaural scene with Bela.
+3. We'll then dig into the spatial audio theory and render a binaural scene with Bela. [You can find the slides here](https://github.com/theleadingzero/belaonurhead/blob/master/workshop/slides-Soundstack2018.pdf).
 
 4. Time permitting, you will have the opportunity to make different types of paper sensors and attach them to Bela Mini in order to control the binaural rendering from Pure Data.
 
