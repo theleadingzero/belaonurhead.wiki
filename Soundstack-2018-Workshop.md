@@ -24,7 +24,7 @@ There is a now a smaller version of the board called Bela Mini based on the Pock
 # Intro to Pure Data
 1. [Getting started with Pure Data](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
 
-2. [Download the examples Pure Data patches]
+2. [Download the examples Pure Data patches](https://github.com/theleadingzero/pure-data-bela-tutorials/archive/workshops-october2018.zip)
 
 3. On your computer, open up [1_Playing an Audio File in PD](https://github.com/theleadingzero/pure-data-bela-tutorials/tree/master/examples/1_Playing%20an%20Audio%20File%20in%20PD). 
 
@@ -41,6 +41,10 @@ Key things to remember:
 * When you create a new project, but sure to say you want it to be a Pure Data project. It defaults to C++ projects which then will ignore any Pure Data patches.
 * The patch needs to be called `_main.pd`. It's highly recommended that you added a comment in the patch to help you identify exactly what that patch is supposed to do. Your computer will start filling up with a multitude of files all called `_main.pd`.
 * Whenever you want to edit the patch, you edit it in Pure Data on your computer, and then you need to upload (or drag and drop) the patch into the Bela IDE in order for those changes to be made on Bela.
+
+# Using an IMU with Bela
+
+# Binaural Audio Rendering on Bela
 
 # Sensor Tutorials
 
