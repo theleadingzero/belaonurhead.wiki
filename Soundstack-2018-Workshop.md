@@ -43,8 +43,12 @@ Key things to remember:
 * Whenever you want to edit the patch, you edit it in Pure Data on your computer, and then you need to upload (or drag and drop) the patch into the Bela IDE in order for those changes to be made on Bela.
 
 # Using an IMU with Bela
+The [Bela On Ur Head Project](https://github.com/theleadingzero/belaonurhead) has all the source code for the IMU handling.
+
+We will work with the [IMU Synth (Pd) Example](https://github.com/theleadingzero/belaonurhead/tree/master/imu-sine-synth-pd).
 
 # Binaural Audio Rendering on Bela
+The virtual vector-based amplitude panning implementation on Bela was primarily written by Rishi Shukla, with the Pd hooks written by Becky Stewart. The source code can be found on [Github](https://github.com/theleadingzero/belaonurhead/tree/master/virtual-VBAP-pd).
 
 # Sensor Tutorials
 
